@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Aerial Vista</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Aerial Vista home">
+          <img src="./assets/logo.svg" alt="Aerial Vista" width="32" height="32" />
+          <span>Aerial Vista</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./portfolio.html">Portfolio</a>
+          <a href="./services.html">Services</a>
+          <a href="./about.html">About</a>
+          <a class="cta active" href="./contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="page-hero">
+        <div class="breadcrumbs"><a href="./index.html">Home</a> / Contact</div>
+        <h1 style="margin:0">Start a project</h1>
+        <p class="muted" style="margin:6px 0 0">Tell us about your shoot. We’ll respond within one business day.</p>
+      </div>
+
+      <section style="padding:24px 0 48px; display:grid; grid-template-columns: 1.1fr .9fr; gap:18px; align-items:start;">
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option>Real Estate</option>
+                <option>Construction</option>
+                <option>Resort/Tourism</option>
+                <option>Brand Campaign</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="date">Target date</label>
+              <input id="date" name="date" type="date" />
+            </div>
+          </div>
+          <div>
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" placeholder="Location, goals, timeline, and any specifics"></textarea>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <button class="button primary" type="submit">Send request</button>
+            <span id="form-status" class="muted" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <aside class="feature" style="position:relative;">
+          <h3>Contact</h3>
+          <p class="muted">Prefer email? Reach us at <a href="mailto:hello@example.com" style="color:var(--accent)">hello@example.com</a></p>
+          <div style="height:12px"></div>
+          <h3>Service area</h3>
+          <p class="muted">Greater metro area, with travel available nationwide upon request.</p>
+          <div style="height:12px"></div>
+          <h3>Hours</h3>
+          <p class="muted">Mon–Fri, 9am–6pm. Weekend flights available.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="brand-col">
+          <a class="brand" href="./index.html">
+            <img src="./assets/logo.svg" alt="Aerial Vista" width="28" height="28" />
+            <span>Aerial Vista</span>
+          </a>
+          <p class="muted">FAA Part 107 • Fully insured</p>
+        </div>
+        <div class="nav-col">
+          <a href="./portfolio.html">Portfolio</a>
+          <a href="./services.html">Services</a>
+          <a href="./about.html">About</a>
+          <a class="active" href="./contact.html">Contact</a>
+        </div>
+        <div class="social-col">
+          <a href="mailto:hello@example.com" aria-label="Email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 0l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12s0-3-0.6-4.4c-0.3-0.8-1-1.5-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.6.8c-.8.3-1.5 1-1.8 1.8C2 9 2 12 2 12s0 3 .6 4.4c.3.8 1 1.5 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.6-.8c.8-.3 1.5-1 1.8-1.8.6-1.4.6-4.4.6-4.4z" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M10 9.75v4.5L14.5 12 10 9.75z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="container fineprint">© <span id="year"></span> Aerial Vista. All rights reserved.</div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+    <script>
+      // Simple form handler (demo only)
+      const form = document.getElementById('contact-form');
+      const statusEl = document.getElementById('form-status');
+      form?.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        statusEl.textContent = 'Sending…';
+        await new Promise(r => setTimeout(r, 700));
+        statusEl.textContent = 'Thanks — we\'ll be in touch shortly!';
+        form.reset();
+      });
+    </script>
+  </body>
+  </html>
+
